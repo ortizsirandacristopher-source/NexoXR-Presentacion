@@ -8,7 +8,9 @@
 
 </div>
 
-![Mano virtual frente a una ventana flotante](imagenes/mano-y-ventana.jpg)
+![Los 21 puntos de seguimiento y la mano virtual de NexoXR](imagenes/portada.jpg)
+
+La cámara del celular ubica 21 puntos de la mano y NexoXR los lleva a una mano virtual.
 
 NexoXR reúne lo que una experiencia de realidad virtual necesita para empezar. Se importa en un proyecto de Unity y un asistente lo configura.
 
