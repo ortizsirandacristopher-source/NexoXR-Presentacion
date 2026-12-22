@@ -1,6 +1,12 @@
+<div align="center">
+
 # NexoXR
 
-**SDK de Unity para crear realidad virtual con las manos, usando un celular y un visor de cartón.**
+**SDK de Unity para crear realidad virtual con las manos, con un celular y un visor de cartón**
+
+[Qué incluye](#qué-incluye) · [Avance](#avance) · [Dónde se usa](#dónde-se-usa) · [Autoría](#autoría-y-derechos)
+
+</div>
 
 ![Mano virtual frente a una ventana flotante](imagenes/mano-y-ventana.jpg)
 
@@ -48,3 +54,11 @@ Identifican versiones privadas del SDK sin mostrar su contenido.
 Creado por **Cristopher Alexander Ortiz Siranda**. Se apoya en Unity, MediaPipe y Google Cardboard, que pertenecen a sus respectivos autores.
 
 © 2026 Cristopher Alexander Ortiz Siranda. Todos los derechos reservados. Este repositorio es solo una presentación: no incluye código ni archivos del SDK, y no autoriza su copia, uso ni distribución.
+
+---
+
+<div align="center">
+
+[Más realidad virtual](https://github.com/ortizsirandacristopher-source/Videojuegos-VR) · [Portafolio](https://github.com/ortizsirandacristopher-source/ortizsirandacristopher-source)
+
+</div>
